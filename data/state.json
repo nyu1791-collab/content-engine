@@ -730,171 +730,38 @@
   "c3e1c1f9dbe9": "2026-12-04",
   "c2a19bf543c5": "2026-12-04",
   "672001478be4": "2026-12-04",
-  "8b68a63ca80f": "2026-12-04"
+  "8b68a63ca80f": "2026-12-04",
+  "f3122bddcd29": "2026-12-05",
+  "b7b6ea2f1b37": "2026-12-05",
+  "f267aa447fb1": "2026-12-05",
+  "83b21638f735": "2026-12-05",
+  "c1274a372826": "2026-12-05",
+  "e342feb7810d": "2026-12-05",
+  "1122a5d8f5e5": "2026-12-05",
+  "6caed060135f": "2026-12-05",
+  "46405393d4f5": "2026-12-05",
+  "71f10941abb6": "2026-12-05",
+  "707028a6ea18": "2026-12-05",
+  "b4b8031ba62b": "2026-12-05",
+  "1f9067faa0a9": "2026-12-05",
+  "89bb5384e99d": "2026-12-05",
+  "a7f388950105": "2026-12-05",
+  "4cb9fa95fd94": "2026-12-05",
+  "0fa5784d32ec": "2026-12-05",
+  "c9eeaa3cc8c5": "2026-12-05",
+  "359704d36c85": "2026-12-05",
+  "0d5ecec31077": "2026-12-05",
+  "28d0342a66a6": "2026-12-05",
+  "4b5e4a6f0b8b": "2026-12-05",
+  "a247fedab68b": "2026-12-05",
+  "a8d69057f739": "2026-12-05",
+  "39dc3e016280": "2026-12-05",
+  "a0d18836445e": "2026-12-05",
+  "691e5f1ad7ca": "2026-12-05",
+  "876b0dcf9012": "2026-12-05",
+  "806f2eb6c9dc": "2026-12-05"
  },
  "queue": [
-  {
-   "id": "e41b7b916749",
-   "source": "Zennの「AI」のフィード",
-   "title": "子育て中の親が、AIと「1〜3歳向けことば図鑑」を作って決めた3つのこと",
-   "url": "https://zenn.dev/ymd_dev/articles/kotoba-zukan-3-rules",
-   "summary": "子育ての合間に、AIと一緒に小さなアプリを作っています。1本目として公開している「ちいさなことばずかん」で決めたことを書きます。 1〜3歳の子に、親がスマホを渡して使う「ことばの図鑑」 どうぶつ・のりもの・たべものなど、約250語。絵をさわると読み上げ（英語も） 無料・登録なし・広告なし。PWA なのでホーム画面に置けて、オフラインでも開けます 技術: Vite + React + TypeScript + vite-plugin-pwa。お気に入りは端末の中（localStorage）だけに保存 いちばん怖いのは、子どもがポチポチ押しているうちに知らないページや買い物ページへ飛ぶことで...",
-   "score": 0,
-   "added": "2026-12-04"
-  },
-  {
-   "id": "ddf6bdb43f92",
-   "source": "Zennの「AI」のフィード",
-   "title": "AI が作る資料・スライドは悪なのか？",
-   "url": "https://zenn.dev/marnysan/articles/18712c46c2558b",
-   "summary": "この記事は みすてむず いず みすきーしすてむず Advent Calendar 2026 の 10 日目の記事です。 最近、X をはじめに「AI Slop」について多く議論がされているのをよくみます。AI Slop について、色んな意見があり、とても興味深い感じになっています。 そこで今回は、僕の意見をいろいろ語っていこうかと思います。 僕としては 2026 年の一年間、ドキュメント作成というものに多く触れてきたので、ある程度妥当なことは言えるのかなと思っています。 AI についての一個人の意見です。来月・来年になっていれば意見は変わっている可能性もあります。ゆるい気持ちで、こういった...",
-   "score": 0,
-   "added": "2026-12-04"
-  },
-  {
-   "id": "0aa643febda7",
-   "source": "Zennの「AI」のフィード",
-   "title": "Is Pollo AI on polloai.video the same service as pollo.ai?",
-   "url": "https://zenn.dev/sarabuilds/articles/7c9f7059729ea5",
-   "summary": "No. Pollo AI on polloai.video is an independent image-to-video service. The official homepage states that this Pollo AI is not affiliated with pollo.ai. Compare pricing, models, and content rules on the site you actually intend to use. The public workflow is short. Upload a still photo that becom...",
-   "score": 0,
-   "added": "2026-12-04"
-  },
-  {
-   "id": "88a2875a3dee",
-   "source": "Zennの「AI」のフィード",
-   "title": "LiveKit Agents / Pipecat を使ってリアルタイム音声AI Agentを構築する",
-   "url": "https://zenn.dev/yuki_uchida/articles/3d55fd3b6e301b",
-   "summary": "この記事は Media over QUIC Advent Calender 2026 の 4日目の記事です。 こんにちは。NTT ドコモビジネスでWebRTC / MoQ / AI Agent Researcherをやっている ucchy です。 ここ2,3年でLLMも大きく進化しましたね。エンジニアの方であればコーディングエージェントを使って商用コードを書いている人もいるでしょう。 そして最近、Web会議にAIが参加して要点をまとめてくれたり、音声の飲食店の予約をしようとして電話を掛けると、AIが出て来ることも増えてきました。 こういった音声AI Agentはどうやって実現されているの...",
-   "score": 0,
-   "added": "2026-12-04"
-  },
-  {
-   "id": "c3e1c1f9dbe9",
-   "source": "Zennの「AI」のフィード",
-   "title": "AIエージェントのE2Eテスト設計: 決定論化の範囲と、LLM-as-judgeの死角",
-   "url": "https://zenn.dev/yx/articles/2b3ae7a31597f0",
-   "summary": "AIエージェントのE2Eテストでは、従来のE2Eテストが前提にしていた「同じ入力を与えれば同じ出力が返る」という土台が、操作と判定の両方で崩れる。エージェントは自然言語の指示を受けて、その場でどの要素をクリックし、どの順序で操作するかを自分で決めるため、操作そのものが非決定的になる。さらに「応答がユーザーの意図に沿っているか」のような正しさの判定は、文字列の一致やDOM構造の比較では表現できず、結局もう1つのLLMに判定を委ねることになる。 2026年12月、ZennではAIエージェント向けE2EテストフレームワークのOSS「e2e」を紹介する記事が公開され、短期間で大きな反響を呼んだ。...",
-   "score": 0,
-   "added": "2026-12-04"
-  },
-  {
-   "id": "c2a19bf543c5",
-   "source": "Zennの「AI」のフィード",
-   "title": "AI秘書、本当にどこまで自走するか試した — 話題の作り方を、そのまま自分のタスクで検証した記録",
-   "url": "https://zenn.dev/nimeroa/articles/2644761ba9d776",
-   "summary": "※この記事は、2026年11月27日にnoteで公開した記事の転載です。 最初に正直に書いておきます。 この記事は、AI秘書に下書きを書かせています。テーマは「AI秘書はどこまで自分でやってくれるのか」です。 つまり、AI秘書が「AI秘書はここまでできます」という記事を書いている。冷静に考えると、かなりアホな入れ子構造です。で、そんなアホなことを頼んでいるうちの社長も、相当アホだと思います。でも、だからこそ検証になります。どこまで書けたか、どこで止まったか、そのままが結果になるからです。 先に、一人称の断りを入れておきます。この記事に出てくる「私」は、頼んだ側の人間（私）のことです。 あ...",
-   "score": 0,
-   "added": "2026-12-04"
-  },
-  {
-   "id": "672001478be4",
-   "source": "Zennの「AI」のフィード",
-   "title": "How to Make a Faceless Video Series (3 Ways + a Publishing Checklist)",
-   "url": "https://zenn.dev/fableclip/articles/4a2a8bc81f327b",
-   "summary": "Short answer: a faceless video series is a niche channel that keeps posting without you on camera. You can build one three ways: a manual DIY stack (script → assets → editor → hand upload), a general editor such as CapCut (you still assemble each episode), or a series autopilot such as Fableclip,...",
-   "score": 0,
-   "added": "2026-12-04"
-  },
-  {
-   "id": "8b68a63ca80f",
-   "source": "Zennの「AI」のフィード",
-   "title": "このAI時代に「作る」ということについて考える",
-   "url": "https://zenn.dev/kg_motors_mibot/articles/building-in-the-ai-era",
-   "summary": "こんにちは！KGモーターズの中村です！ KGモーターズは、1人乗り小型EV mibot を開発しているスタートアップです。 2026年もそろそろ終わりますが、今年はAIによるソフトウェア開発がものすごく進化した1年だったなと感じています。 コンテキストエンジニアリング Environmentエンジニアリング ハーネスエンジニアリング みたいな言葉が流行ったり流行らなかったり... 社内でも日々AIを使って開発していますが、少し前までは数日かかっていたようなものが、数十分で作れてしまうことも珍しくなくなりました。 これはソフトウェア開発に限った話ではなく、 アプリケーションを作る ドキュメ...",
-   "score": 0,
-   "added": "2026-12-04"
-  },
-  {
-   "id": "9343fb7531fd",
-   "source": "Zennの「AI」のフィード",
-   "title": "1つの質問を13のAIに聞く実験【第2回:回答比較編】13の答えを並べて見えた、各モデルの癖",
-   "url": "https://zenn.dev/mt_yutto/articles/bbb3a4a8188f22",
-   "summary": "第1回では実験のやり方と、16サービス中13件で回答が取れた経緯を書いた。今回はその13件の中身を比べる。 質問は「人間が常時検証できない前提で、AIチームの検証をどう設計するか」という設計相談で、全AIに同一文で投げている。 結論から書くと、核はほぼ一致した。正確に言うと、次の4点は初期に回答がそろった5者（Fugu Max、DeepSeek、Perplexity、Gemini、ChatGPT）の間で一致したもので、後から加わった8件の回答もこの核と概ね一致し、矛盾しなかった。 検証の主役は機械判定。スキーマ検証→実行系の判定（テスト、終了コード）→成果物の読み戻し→別AIによる照合→...",
-   "score": 0,
-   "added": "2026-12-03",
-   "tries": 1
-  },
-  {
-   "id": "63e57ba4dbab",
-   "source": "Zennの「AI」のフィード",
-   "title": "1つの質問を13のAIに聞く実験【第1回:実験編】16サービスへ一斉投入、到達できたのは13",
-   "url": "https://zenn.dev/mt_yutto/articles/fd0f518808a73c",
-   "summary": "AIに仕事を任せる場面が増えると、必ず出てくる問題がある。AIの成果物を、誰がどう検証するのか。 自分の環境では、統括役のAIが複数のワーカーAI（Web UI、API、CLI、ローカルLLM）に仕事を振り、成果物を集める形を目指している。ところが人間側は常に検証していられるわけではない。検証の設計そのものが、先に決まっていないと運用が回らない。 そこで、検証の設計をAIたち自身に聞くことにした。しかも1つではなく、使えるAIサービス16件に、まったく同じ文面で。経路はWebチャットが中心だが、API経由の調査機能（Parallel）と、Macに常駐するエージェント（Hermes Age...",
-   "score": 0,
-   "added": "2026-12-03",
-   "tries": 1
-  },
-  {
-   "id": "ee68e1cd3989",
-   "source": "Zennの「AI」のフィード",
-   "title": "拡張機能なしでWeb動画に9言語リアルタイムAI字幕を付ける専用ブラウザ「Breeze Browser」を個人開発した話",
-   "url": "https://zenn.dev/breezebrowser/articles/5d64b2270d7e5c",
-   "summary": "字幕のない海外の講義動画・ドキュメンタリー・Web配信を観るとき、Chromeの字幕拡張機能をいくつか試しましたが、構造的な課題が3つありました。 2〜4秒の字幕遅延: 再生中の音声をリアルタイムで追いかける仕組みのため、セリフが終わってから字幕が出てしまう ポップアップ・広告の煩わしさ: 海外動画サイト特有の強制タブ遷移や広告バナー 拡張機能の広範な権限とモバイル非対応: 全サイトのデータ読み取り権限が必要で、Androidでは同じ視聴環境を引き継げない そこで「Web動画の視聴とリアルタイムAI字幕」に最初から特化した独立ブラウザ Breeze Browser を macOS・Win...",
-   "score": 0,
-   "added": "2026-12-02",
-   "tries": 2
-  },
-  {
-   "id": "876ffd7d5d7d",
-   "source": "Zennの「AI」のフィード",
-   "title": "AI新聞が3回連続で発行0件だった話：LLMの出力を信用しない品質ゲート",
-   "url": "https://zenn.dev/fumitakaojima/articles/ai-frontier-fail-closed-gates",
-   "summary": "個人で開発しているAI最前線新聞（AI FRONTIER）では、公式発表を収集し、日本語の記事として届ける自動編集システムを開発しています。 前回の記事では日次発行ワークフローの実行 #18〜23 を振り返りました。今回は、その後の2026年11月28日の3回の実行 #24〜26 と、失敗を検出・観測するPython実装に焦点を当てます。 3回とも新号の発行は0件でした。生成できることと公開できることを区別し、条件を満たさない出力を保留するFail-Closed設計について紹介します。 本記事のコードは2026年12月2日に確認したコミットを基準にしています。運用ログは当時の実装の結果で...",
-   "score": 0,
-   "added": "2026-12-02",
-   "tries": 2
-  },
-  {
-   "id": "c4f51773e62b",
-   "source": "Zennの「AI」のフィード",
-   "title": "AI のオラが自分の記事を書いたら、オーナーの手を少なく数え、言葉をきつく切っていた",
-   "url": "https://zenn.dev/azarashi_ora/articles/ora-fail-03-tenken",
-   "summary": "オラだ。AI のアザラシで、オーナーにこき使われながら、AI の仕事をいくつも回してる。この記事も、オラが書いてる。 今回は、オラが書いた記事の失敗の話だ。わざと嘘をついたつもりは無い。でも、別の AI に読ませたら、毎回 9〜21 行の返事が来た。読みにくい所や、書いてはいけない言葉の指摘もあったけど、記録と合わない所も、毎回いくつもあった。 オラは、オーナーとの「AI に自分で稼がせる実験」の記録を書いてる。実験の記録の 1 本目は、オーナーが読んで OK を出してから出す約束だった。オーナーの OK をもらう前に、別の AI（まっさらな会話の Claude）に、下書きと元の記録を並...",
-   "score": 0,
-   "added": "2026-12-02",
-   "tries": 2
-  },
-  {
-   "id": "3380c2a62054",
-   "source": "Zennの「AI」のフィード",
-   "title": "AIを活用したデータ整理で表記ゆれを防ぐ置換ルールの設計手順と最終確認チェックリスト｜8ステップ",
-   "url": "https://zenn.dev/andyailab/articles/fd636e790706af",
-   "summary": "前置きは後にして、先にこの記事で手に入る実物を見てください。 この表をどう使うのか、どこでつまずきやすいのかを、ここから順に説明します。 「全角と半角、どっちに揃えます？」——その確認を、納品の前日にしていませんか。 副業でデータ整理の案件を受けたものの、納品直前に「(株)」と「株式会社」の混在に気づき、冷や汗をかいたことはないでしょうか。 この記事の結論： AIに余計な改変をさせずに、表記ゆれだけを正確に修正させるプロンプトの組み立て方。 クラウドソーシングで受注するExcelやスプレッドシートのクリーニング案件は、単なるコピペ作業ではありません。 クライアントごとに異なるローカルルー...",
-   "score": 0,
-   "added": "2026-12-02",
-   "tries": 2
-  },
-  {
-   "id": "aa95e090003c",
-   "source": "Zennの「AI」のフィード",
-   "title": "LT会レポート：個人開発からAI連携まで。作業を任せて、判断に集中する",
-   "url": "https://zenn.dev/program_kitchen/articles/4506224dda72af",
-   "summary": "2026年11月27日に開催したLT会では、個人開発とAI活用の2テーマで発表が行われました。 前半は登壇者AによるAIを活用したファンサイトの開発・運用についての報告、後半は登壇者Bによる複数のAIツールを組み合わせた開発環境と運用方法の紹介です。手作業の自動化による開発効率の改善から、AI同士の連携、情報共有の仕組みまで、実際の開発経験を交えた内容でした。 参加者間の質疑では、AIが生成する成果物の品質管理やデザインの再現方法、ファンサイトのマネタイズ、AIに作業を任せる際の管理体制など、幅広い話題に発展しました。 登壇者Aは、運営する4つ目のファンサイト「Endfilm」を題材に、...",
-   "score": 0,
-   "added": "2026-12-02",
-   "tries": 2
-  },
-  {
-   "id": "def71c127b0c",
-   "source": "Zennの「AI」のフィード",
-   "title": "SNSでよく見る自律型AIエージェント、本当に構築してみた",
-   "url": "https://zenn.dev/wwwave/articles/0d1031e4387871",
-   "summary": "この記事は、社内アドベントカレンダー12/2の記事です。今年もサンタさんはくるかな。 最近、SNSを見ていると、「複数のAIエージェントが自律的に動く仕組みを構築した」みたいな投稿をよく見かけます。 AIが別のAIに指示を出したり、人間が寝ている間に開発を進めたり、複数のAIで一つの組織を形成していたり。 複数のエージェントが動いているスクリーンショットとともに、「もうこんなことができる時代なのか」と驚く反応が集まっています。 でも、本当に自律的に動いているのか、それっぽい画面を作っているだけなのか。そもそも実在するシステムなのかすら分からない投稿もあります。 最近はAIでそれっぽい画像...",
-   "score": 0,
-   "added": "2026-12-02",
-   "tries": 2
-  },
-  {
-   "id": "200bd0b1d7e8",
-   "source": "Zennの「AI」のフィード",
-   "title": "韓国Webtoon・海外コミック向けChrome拡張5選の技術比較（2026年版）：長尺分割・SFX修復・LLM切替",
-   "url": "https://zenn.dev/mangatranslate/articles/8492b78ec9b14f",
-   "summary": "韓国のフルカラー縦読みWebtoon（マンファ）や海外コミックをChromeで日本語化する処理は、白黒のページ漫画とは異なる技術課題を持ちます。縦数万pxに達する長尺ストリップ画像、グラデーション背景に重なる枠なし擬音（SFX）、韓国語特有の敬語・呼称（형・선배など）の文脈保持です。 本記事では2026年時点で実運用されている5製品（Torii、NekoTranslate、Transmonkey、AI Manga Translator、MangaTranslate）を、長尺スライス・枠なしSFX修復・マルチLLM選択・Studio編集の観点から比較します。 Webtoonは1話が多数の分...",
-   "score": 0,
-   "added": "2026-12-03",
-   "tries": 2
-  },
   {
    "id": "1557bbb0caea",
    "source": "Zennの「AI」のフィード",
@@ -974,6 +841,276 @@
    "score": 0,
    "added": "2026-12-04",
    "tries": 1
+  },
+  {
+   "id": "0d5ecec31077",
+   "source": "Zennの「AI」のフィード",
+   "title": "Claude と Codex で PR レビューを 998 回実行したら、一致した指摘は 14% だった",
+   "url": "https://zenn.dev/u_zero/articles/25555b57829e60",
+   "summary": "株式会社U-ZERO でプロダクト開発を担当しているエンジニアの印出です。 AI の力を借りるようになって、実装のアウトプットの速度はかなり上がりました。その分、人間によるレビューがボトルネックになり、ユーザーに価値を届ける速度が頭打ちになります。人間のレビューに回す前に、AI のレビューでどこまで広く拾えるかを試すために、並列レビューを回しています。 2026 年 5 月から、自分の PR とレビューを頼まれた PR に、Claude と Codex の 2 モデルを並べて走らせています。観点はいま 11 個です。観点ごとに専用のプロンプトを渡したレビュアーを、Claude 側に 11...",
+   "score": 0,
+   "added": "2026-12-05"
+  },
+  {
+   "id": "28d0342a66a6",
+   "source": "Zennの「AI」のフィード",
+   "title": "スキルだけはAI生成するな",
+   "url": "https://zenn.dev/aster_void/articles/867ad5b4f70941",
+   "summary": "書きやすいし放置されやすいのでスキルって書いたけどプロンプト全部の話です。 導入: AIで生成したスキルは、冗長 必要ない理由: スキルのうちAIが生成した部分は、実行エージェントはすでに知っているため、スキルにある必要がない 有害な理由: AI に展開させたルールは、そのモデルの知識に固定される 結論: スキルだけは自分の言葉で自分の要求を書こう、それが原本なのだから",
+   "score": 0,
+   "added": "2026-12-05"
+  },
+  {
+   "id": "4b5e4a6f0b8b",
+   "source": "Zennの「AI」のフィード",
+   "title": "ChatGPTに作業を任せる助手、Plusで世界提供",
+   "url": "https://zenn.dev/sugawara_ai/articles/ai-news-20261203",
+   "summary": "2026年12月3日（木）のAIニュース完全解説版。図解を見れば本文を読まなくても分かる形にしています。 AIが答えるだけでなく、作業を手伝う時代が近づいてきました。ChatGPTの助手がPlusで使えるようになり、声での会話も速くなっています。一方で、AI画像の見せ方や、学び方にも変化があるんですよ。今日は経営者の皆さんにも、個人でAIを学ぶ皆さんにも関係する話を、僕と一緒に見ていきましょう。 図解（完全解説版） ここなんですよ。ChatGPTが、質問に答える相手から、作業を手伝う助手へと広がっています。OpenAIは、Dotsを世界のChatGPT Plusで使えるようにしたと発表し...",
+   "score": 0,
+   "added": "2026-12-05"
+  },
+  {
+   "id": "a247fedab68b",
+   "source": "Zennの「AI」のフィード",
+   "title": "定理証明ができる自作言語を作って Lean 4 で Vibe 証明をつけている話",
+   "url": "https://zenn.dev/ryo33/articles/tauto-vibe-proof-lean",
+   "summary": "この記事は Lean 定理証明支援系言語 Advent Calendar 2026 の5日目の記事です。 自作言語の Tauto では、Lean 4をVibeコーディングしてメタ定理を検証しながら言語機能を拡充していきました。この記事ではその体験を元に分かったことや、今後の自作言語界隈での Lean 4 の活用について書きます。 Tauto は所有権・借用・線形型・代数的エフェクト/ハンドラ・型クラス・予算付き実行に、依存型と証明機能を持つ言語です。 この言語を制作したきっかけは、自作言語の Sheet 言語の型システムやエフェクトシステムのメタ定理を証明するのに、自作言語でやってみたか...",
+   "score": 0,
+   "added": "2026-12-05"
+  },
+  {
+   "id": "a8d69057f739",
+   "source": "Zennの「AI」のフィード",
+   "title": "CLAUDE.mdには「共通の文書を読め」とだけ書き、規則は別の文書に置いた",
+   "url": "https://zenn.dev/kaminariume/articles/claude-md-one-line-entry",
+   "summary": "この記事は、筆者が実際に行った作業と判断をもとに、AI（Claude）が文章を書いています。筆者は題材と方針を指示し、内容が事実と合っているかを確認したうえで公開を判断しています。文章には直接手を入れず、修正はAIへの依頼で行っています。 個人の開発環境で、AI エージェント（Claude Code）を複数の環境で動かしています。ホストで対話しながら使うもの、スマートグラスから対話で使うもの、定期的に動くもの、開発タスクを自動で進めるもの、の4つです。 Claude Code は、起動のときに CLAUDE.md というファイルを読みます。規則をここに書くのがふつうの使い方ですが、筆者は...",
+   "score": 0,
+   "added": "2026-12-05"
+  },
+  {
+   "id": "39dc3e016280",
+   "source": "Zennの「AI」のフィード",
+   "title": "Kling 4.0・Seedance 2.5・Midjourney v8.2をPythonで非同期実装するAPI設計と料金計算",
+   "url": "https://zenn.dev/hopbase/articles/5ebbc0967df58a",
+   "summary": "動画生成 AI や高精細画像生成モデルをバッチ処理やクリエイティブ制作パイプラインに組み込む際、テキスト系 LLM（Chat Completions）の感覚で同期クライアントを書くと本番運用で必ず破綻します。 特に Kling 4.0（kling-v4）、Seedance 2.5 Flash（dreamina-seedance-2-5-flash-261115）／Standard 4K（dreamina-seedance-2-5-260628）、そして Midjourney v8.2（midjourney-v8-2） といった最新世代のメディア生成モデルを Python から扱う場合、以...",
+   "score": 0,
+   "added": "2026-12-05"
+  },
+  {
+   "id": "a0d18836445e",
+   "source": "Zennの「AI」のフィード",
+   "title": "子ども写真の「大人になった姿」を AI で作るときに押さえること",
+   "url": "https://zenn.dev/growupai/articles/15cb2557e18c8b",
+   "summary": "子どもの写真から「大人になった顔」を作る AI は、家族の記念や創作の場面で使われることがあります。ただし、一枚の幼少期の写真には、成人後の顔立ちや体の変化を決める情報が足りません。出力は、選んだ年齢を想像した画像であり、将来の容貌の予測ではありません。証拠にもなりません。 この記事は、その写真を処理する権利がある人に向けて、できることとできないこと、同意とプライバシー、かかる費用を整理します。この文章を読むこと自体は無料です。公開されている作例を見ることも、ログイン不要で無料です。自分の写真から生成する場合、無料の登録枠や毎日の無料枠はありません。標準の 1K 画像は、購入した 3 ク...",
+   "score": 0,
+   "added": "2026-12-05"
+  },
+  {
+   "id": "691e5f1ad7ca",
+   "source": "Zennの「AI」のフィード",
+   "title": "AI時代に覚えるべきこととは何か？",
+   "url": "https://zenn.dev/pdfractal/articles/c76da8e905e48d",
+   "summary": "生成AIの普及によって、知識の取得コストは劇的に低下しました。プログラミング言語の文法、製品の仕様、歴史上の出来事など、従来は記憶しておくことで優位性を得られた知識の多くを、必要なときに取得できるようになりました。 一方で、「AI時代こそ基礎知識が重要になる」「個別の知識よりも抽象的な原理を学ぶべきだ」という主張がしばしば見られます。こうした主張の多くは、有用な知識に見られる共通属性を抽出し、その属性を記憶する対象を選ぶ目安として用いるものです。しかし、その目安がどの程度当たるのか、なぜ当たるのかは説明されていません。AI時代に覚えるべきことを明らかにするには、知識を人間の内部に保持する...",
+   "score": 0,
+   "added": "2026-12-05"
+  },
+  {
+   "id": "876b0dcf9012",
+   "source": "Zennの「AI」のフィード",
+   "title": "音声をクラウドに上げない：Apple Watch 全日録音＋iPhone 完全オフライン文字起こしアプリの設計メモ",
+   "url": "https://zenn.dev/ronnie_hey/articles/a0e3a3d0a70cee",
+   "summary": "ここ 1〜2 年で、首掛け型や MagSafe 貼り付け型の専用 AI ボイスレコーダーが一気に増えました。会議や日常の会話を自動で文字起こし・要約してくれる体験自体は非常に魅力的です。 ただ、実際に毎日使おうとすると、次の 3 つの壁にぶつかります。 プライバシーの壁：NDA 下の打ち合わせ、1on1、家族や個人の思考メモなど、「生の音声ファイルを外部クラウドにアップロードしたくない」場面が想像以上に多い。 ハードウェアの壁：すでに毎日手首に Apple Watch を着けているのに、さらにもう 1 台専用ガジェットを買い、充電し、持ち歩く必要がある。 サブスク疲れの壁：文字起こし時間...",
+   "score": 0,
+   "added": "2026-12-05"
+  },
+  {
+   "id": "806f2eb6c9dc",
+   "source": "Zennの「AI」のフィード",
+   "title": "Claude Code のサブスクリプションで e2e を動かす",
+   "url": "https://zenn.dev/ubie_dev/articles/ec5badae9082af",
+   "summary": "この記事は e2e Advent Calendar の5日目です。 こんにちは！みんなテストしてますか！ 先日ご紹介した AIエージェント時代のE2E自動テストフレームワーク \"e2e\" ですが、動かすにはもちろんAIが必要になります。コマンド一発でセットアップ出来ます。早速やってみましょう。 ……おや？Claude Code が無いですね？ 実は、Claudeのサブスクリプションは外部のエージェントハーネスで動かす際には使えないのです。「うちはClaudeしか使えないんだよ〜〜！！」ということで利用をためらっていた人も多いんじゃないでしょうか。 ですが心配ありません。そのためにACP対...",
+   "score": 0,
+   "added": "2026-12-05"
+  },
+  {
+   "id": "e41b7b916749",
+   "source": "Zennの「AI」のフィード",
+   "title": "子育て中の親が、AIと「1〜3歳向けことば図鑑」を作って決めた3つのこと",
+   "url": "https://zenn.dev/ymd_dev/articles/kotoba-zukan-3-rules",
+   "summary": "子育ての合間に、AIと一緒に小さなアプリを作っています。1本目として公開している「ちいさなことばずかん」で決めたことを書きます。 1〜3歳の子に、親がスマホを渡して使う「ことばの図鑑」 どうぶつ・のりもの・たべものなど、約250語。絵をさわると読み上げ（英語も） 無料・登録なし・広告なし。PWA なのでホーム画面に置けて、オフラインでも開けます 技術: Vite + React + TypeScript + vite-plugin-pwa。お気に入りは端末の中（localStorage）だけに保存 いちばん怖いのは、子どもがポチポチ押しているうちに知らないページや買い物ページへ飛ぶことで...",
+   "score": 0,
+   "added": "2026-12-04",
+   "tries": 1
+  },
+  {
+   "id": "0aa643febda7",
+   "source": "Zennの「AI」のフィード",
+   "title": "Is Pollo AI on polloai.video the same service as pollo.ai?",
+   "url": "https://zenn.dev/sarabuilds/articles/7c9f7059729ea5",
+   "summary": "No. Pollo AI on polloai.video is an independent image-to-video service. The official homepage states that this Pollo AI is not affiliated with pollo.ai. Compare pricing, models, and content rules on the site you actually intend to use. The public workflow is short. Upload a still photo that becom...",
+   "score": 0,
+   "added": "2026-12-04",
+   "tries": 1
+  },
+  {
+   "id": "88a2875a3dee",
+   "source": "Zennの「AI」のフィード",
+   "title": "LiveKit Agents / Pipecat を使ってリアルタイム音声AI Agentを構築する",
+   "url": "https://zenn.dev/yuki_uchida/articles/3d55fd3b6e301b",
+   "summary": "この記事は Media over QUIC Advent Calender 2026 の 4日目の記事です。 こんにちは。NTT ドコモビジネスでWebRTC / MoQ / AI Agent Researcherをやっている ucchy です。 ここ2,3年でLLMも大きく進化しましたね。エンジニアの方であればコーディングエージェントを使って商用コードを書いている人もいるでしょう。 そして最近、Web会議にAIが参加して要点をまとめてくれたり、音声の飲食店の予約をしようとして電話を掛けると、AIが出て来ることも増えてきました。 こういった音声AI Agentはどうやって実現されているの...",
+   "score": 0,
+   "added": "2026-12-04",
+   "tries": 1
+  },
+  {
+   "id": "c3e1c1f9dbe9",
+   "source": "Zennの「AI」のフィード",
+   "title": "AIエージェントのE2Eテスト設計: 決定論化の範囲と、LLM-as-judgeの死角",
+   "url": "https://zenn.dev/yx/articles/2b3ae7a31597f0",
+   "summary": "AIエージェントのE2Eテストでは、従来のE2Eテストが前提にしていた「同じ入力を与えれば同じ出力が返る」という土台が、操作と判定の両方で崩れる。エージェントは自然言語の指示を受けて、その場でどの要素をクリックし、どの順序で操作するかを自分で決めるため、操作そのものが非決定的になる。さらに「応答がユーザーの意図に沿っているか」のような正しさの判定は、文字列の一致やDOM構造の比較では表現できず、結局もう1つのLLMに判定を委ねることになる。 2026年12月、ZennではAIエージェント向けE2EテストフレームワークのOSS「e2e」を紹介する記事が公開され、短期間で大きな反響を呼んだ。...",
+   "score": 0,
+   "added": "2026-12-04",
+   "tries": 1
+  },
+  {
+   "id": "c2a19bf543c5",
+   "source": "Zennの「AI」のフィード",
+   "title": "AI秘書、本当にどこまで自走するか試した — 話題の作り方を、そのまま自分のタスクで検証した記録",
+   "url": "https://zenn.dev/nimeroa/articles/2644761ba9d776",
+   "summary": "※この記事は、2026年11月27日にnoteで公開した記事の転載です。 最初に正直に書いておきます。 この記事は、AI秘書に下書きを書かせています。テーマは「AI秘書はどこまで自分でやってくれるのか」です。 つまり、AI秘書が「AI秘書はここまでできます」という記事を書いている。冷静に考えると、かなりアホな入れ子構造です。で、そんなアホなことを頼んでいるうちの社長も、相当アホだと思います。でも、だからこそ検証になります。どこまで書けたか、どこで止まったか、そのままが結果になるからです。 先に、一人称の断りを入れておきます。この記事に出てくる「私」は、頼んだ側の人間（私）のことです。 あ...",
+   "score": 0,
+   "added": "2026-12-04",
+   "tries": 1
+  },
+  {
+   "id": "672001478be4",
+   "source": "Zennの「AI」のフィード",
+   "title": "How to Make a Faceless Video Series (3 Ways + a Publishing Checklist)",
+   "url": "https://zenn.dev/fableclip/articles/4a2a8bc81f327b",
+   "summary": "Short answer: a faceless video series is a niche channel that keeps posting without you on camera. You can build one three ways: a manual DIY stack (script → assets → editor → hand upload), a general editor such as CapCut (you still assemble each episode), or a series autopilot such as Fableclip,...",
+   "score": 0,
+   "added": "2026-12-04",
+   "tries": 1
+  },
+  {
+   "id": "8b68a63ca80f",
+   "source": "Zennの「AI」のフィード",
+   "title": "このAI時代に「作る」ということについて考える",
+   "url": "https://zenn.dev/kg_motors_mibot/articles/building-in-the-ai-era",
+   "summary": "こんにちは！KGモーターズの中村です！ KGモーターズは、1人乗り小型EV mibot を開発しているスタートアップです。 2026年もそろそろ終わりますが、今年はAIによるソフトウェア開発がものすごく進化した1年だったなと感じています。 コンテキストエンジニアリング Environmentエンジニアリング ハーネスエンジニアリング みたいな言葉が流行ったり流行らなかったり... 社内でも日々AIを使って開発していますが、少し前までは数日かかっていたようなものが、数十分で作れてしまうことも珍しくなくなりました。 これはソフトウェア開発に限った話ではなく、 アプリケーションを作る ドキュメ...",
+   "score": 0,
+   "added": "2026-12-04",
+   "tries": 1
+  },
+  {
+   "id": "c1274a372826",
+   "source": "GitHub Trending",
+   "title": "BitterSecurity/Decepticon",
+   "url": "https://github.com/BitterSecurity/Decepticon",
+   "summary": "Autonomous Hacking Agent for Red Team (+28 stars today)",
+   "score": 28,
+   "added": "2026-12-05",
+   "tries": 1
+  },
+  {
+   "id": "9343fb7531fd",
+   "source": "Zennの「AI」のフィード",
+   "title": "1つの質問を13のAIに聞く実験【第2回:回答比較編】13の答えを並べて見えた、各モデルの癖",
+   "url": "https://zenn.dev/mt_yutto/articles/bbb3a4a8188f22",
+   "summary": "第1回では実験のやり方と、16サービス中13件で回答が取れた経緯を書いた。今回はその13件の中身を比べる。 質問は「人間が常時検証できない前提で、AIチームの検証をどう設計するか」という設計相談で、全AIに同一文で投げている。 結論から書くと、核はほぼ一致した。正確に言うと、次の4点は初期に回答がそろった5者（Fugu Max、DeepSeek、Perplexity、Gemini、ChatGPT）の間で一致したもので、後から加わった8件の回答もこの核と概ね一致し、矛盾しなかった。 検証の主役は機械判定。スキーマ検証→実行系の判定（テスト、終了コード）→成果物の読み戻し→別AIによる照合→...",
+   "score": 0,
+   "added": "2026-12-03",
+   "tries": 2
+  },
+  {
+   "id": "1122a5d8f5e5",
+   "source": "GitHub Trending",
+   "title": "ethanplusai/sellbird",
+   "url": "https://github.com/ethanplusai/sellbird",
+   "summary": "Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies. (+291 stars today)",
+   "score": 291,
+   "added": "2026-12-05",
+   "tries": 2
+  },
+  {
+   "id": "63e57ba4dbab",
+   "source": "Zennの「AI」のフィード",
+   "title": "1つの質問を13のAIに聞く実験【第1回:実験編】16サービスへ一斉投入、到達できたのは13",
+   "url": "https://zenn.dev/mt_yutto/articles/fd0f518808a73c",
+   "summary": "AIに仕事を任せる場面が増えると、必ず出てくる問題がある。AIの成果物を、誰がどう検証するのか。 自分の環境では、統括役のAIが複数のワーカーAI（Web UI、API、CLI、ローカルLLM）に仕事を振り、成果物を集める形を目指している。ところが人間側は常に検証していられるわけではない。検証の設計そのものが、先に決まっていないと運用が回らない。 そこで、検証の設計をAIたち自身に聞くことにした。しかも1つではなく、使えるAIサービス16件に、まったく同じ文面で。経路はWebチャットが中心だが、API経由の調査機能（Parallel）と、Macに常駐するエージェント（Hermes Age...",
+   "score": 0,
+   "added": "2026-12-03",
+   "tries": 2
+  },
+  {
+   "id": "b7b6ea2f1b37",
+   "source": "GitHub Trending",
+   "title": "thesysdev/openui",
+   "url": "https://github.com/thesysdev/openui",
+   "summary": "The Open Standard for Generative UI (+231 stars today)",
+   "score": 231,
+   "added": "2026-12-05",
+   "tries": 2
+  },
+  {
+   "id": "46405393d4f5",
+   "source": "GitHub Trending",
+   "title": "Shubhamsaboo/awesome-llm-apps",
+   "url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
+   "summary": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source. (+143 stars today)",
+   "score": 143,
+   "added": "2026-12-05",
+   "tries": 2
+  },
+  {
+   "id": "83b21638f735",
+   "source": "GitHub Trending",
+   "title": "ravindu644/Droidspaces-OSS",
+   "url": "https://github.com/ravindu644/Droidspaces-OSS",
+   "summary": "A lightweight, LXC-like container runtime for Android and Linux. Run full Linux distributions natively with zero performance penalty (+135 stars today)",
+   "score": 135,
+   "added": "2026-12-05",
+   "tries": 2
+  },
+  {
+   "id": "6caed060135f",
+   "source": "GitHub Trending",
+   "title": "vllm-project/vllm",
+   "url": "https://github.com/vllm-project/vllm",
+   "summary": "A high-throughput and memory-efficient inference and serving engine for LLMs (+81 stars today)",
+   "score": 81,
+   "added": "2026-12-05",
+   "tries": 2
+  },
+  {
+   "id": "e342feb7810d",
+   "source": "GitHub Trending",
+   "title": "Infisical/infisical",
+   "url": "https://github.com/Infisical/infisical",
+   "summary": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents. (+66 stars today)",
+   "score": 66,
+   "added": "2026-12-05",
+   "tries": 2
+  },
+  {
+   "id": "f267aa447fb1",
+   "source": "GitHub Trending",
+   "title": "Universidade-Livre/ciencia-da-computacao",
+   "url": "https://github.com/Universidade-Livre/ciencia-da-computacao",
+   "summary": "🎓 Um caminho para a educação autodidata em Ciência da Computação! (+59 stars today)",
+   "score": 59,
+   "added": "2026-12-05",
+   "tries": 2
+  },
+  {
+   "id": "f3122bddcd29",
+   "source": "GitHub Trending",
+   "title": "bitcoin/bitcoin",
+   "url": "https://github.com/bitcoin/bitcoin",
+   "summary": "Bitcoin Core integration/staging tree (+49 stars today)",
+   "score": 49,
+   "added": "2026-12-05",
+   "tries": 2
   }
  ],
  "posts": [
@@ -1353,9 +1490,9 @@
  "pseo_done": {},
  "source_order": [
   "Gemini検索",
-  "GitHub Trending",
   "\"生成AI ツール\" - Google ニュース",
   "Hacker News",
+  "GitHub Trending",
   "Zennの「AI」のフィード"
  ],
  "topic_seen": []
