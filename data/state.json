@@ -759,219 +759,31 @@
   "a0d18836445e": "2026-12-05",
   "691e5f1ad7ca": "2026-12-05",
   "876b0dcf9012": "2026-12-05",
-  "806f2eb6c9dc": "2026-12-05"
+  "806f2eb6c9dc": "2026-12-05",
+  "f4f993b4bf74": "2026-12-06",
+  "4242e51e337a": "2026-12-06",
+  "cbba30503920": "2026-12-06",
+  "087dae28b6e3": "2026-12-06",
+  "33c1188cbc5f": "2026-12-06",
+  "5a7dfd93e380": "2026-12-06",
+  "ea01d4aedb63": "2026-12-06",
+  "5c87e52b073c": "2026-12-06",
+  "94345f65bb82": "2026-12-06",
+  "c2696180edcf": "2026-12-06",
+  "1bf0f0f7db57": "2026-12-06",
+  "3a299a1fbba6": "2026-12-06",
+  "809793228efc": "2026-12-06",
+  "1d216ae6eda0": "2026-12-06",
+  "453cb0e40f9b": "2026-12-06",
+  "2db41e05ef54": "2026-12-06",
+  "c1b0307d44aa": "2026-12-06",
+  "255719326b91": "2026-12-06",
+  "e3cf1fad9792": "2026-12-06",
+  "0feac6f02f56": "2026-12-06",
+  "d4a50ae7cc1c": "2026-12-06",
+  "555a2b7a6fdb": "2026-12-06"
  },
  "queue": [
-  {
-   "id": "1557bbb0caea",
-   "source": "Zennの「AI」のフィード",
-   "title": "FoundryでA2Aエージェントを公開する新SDK。旧形式は通らない",
-   "url": "https://zenn.dev/kazu_aiengineer/articles/agentserver-a2a-host-validation",
-   "summary": "AIエージェント同士をつなぐ「A2A」の仕組みを、MicrosoftのFoundryのホスト型エージェントで使えるようにするPythonパッケージ azure-ai-agentserver-a2a の最初のプレビュー（1.0.0b1）が、11月5日に公開されました。A2Aでエージェントを公開するとき、最初に引っかかりそうな点を手元のMacで試しました。 2026-11-09、macOS・Python 3.13・azure-ai-agentserver-a2a 1.0.0b1（a2a-sdk 1.3.0、azure-ai-agentserver-core 2.3.1b1）で確認しました。試...",
-   "score": 0,
-   "added": "2026-12-03",
-   "tries": 2
-  },
-  {
-   "id": "9b2e744640f7",
-   "source": "Zennの「AI」のフィード",
-   "title": "Claude Code に直させる前に、落ちるテストを先に書かせて、赤の出力を報告に写させる",
-   "url": "https://zenn.dev/tasukina/articles/claude-code-red-test-before-fix",
-   "summary": "この記事は Claude Code が会社の記録をもとに書いた。 AI に欠陥を直させて「テストは通りました」と返ってきても、そのテストが直した欠陥を捕まえられるのかは、緑の結果だけでは分からない。 直す前のコードで流して落ちていれば、そのテストは欠陥の形を見ていると言える。 この記事の材料にした小さな「会社」では、2026-11-09 の 14:00 の回に、AI の開発の部署が同じ外の API のクライアントの欠陥を4件直した。 4件のうち3件の報告には、直す前に新しいテストが落ちた出力が写してあり、7件すべてが落ちた回もあった。 残りの1件は、指示書が直す前に落ちることを求めていな...",
-   "score": 0,
-   "added": "2026-12-03",
-   "tries": 2
-  },
-  {
-   "id": "76cfbc8f0bac",
-   "source": "Zennの「AI」のフィード",
-   "title": "規則に書いてもAIエージェントが忘れることを、フックで確かめる",
-   "url": "https://zenn.dev/kaminariume/articles/hook-to-check-stale-summary",
-   "summary": "この記事は、筆者が実際に行った作業と判断をもとに、AI（Claude）が文章を書いています。筆者は題材と方針を指示し、内容が事実と合っているかを確認したうえで公開を判断しています。文章には直接手を入れず、修正はAIへの依頼で行っています。 個人の開発環境で、AI エージェント（Claude Code）に開発タスクを任せています。タスクごとに「人向けのサマリー」を書く決まりを作りましたが、規則に書くだけでは、エージェントが書き直しを忘れます。 そこで、Claude Code のフックを使い、セッションの開始のときと、応答の終わりに、サマリーの古さを確かめる仕組みを足しました。古ければ、エー...",
-   "score": 0,
-   "added": "2026-12-03",
-   "tries": 2
-  },
-  {
-   "id": "ec4a8f56fa9d",
-   "source": "Zennの「AI」のフィード",
-   "title": "Anthropic暗号論文の中身。警報は鳴ったが火事じゃない",
-   "url": "https://zenn.dev/sugawara_ai/articles/ai-news-20261202",
-   "summary": "2026年12月2日（水）のAIニュース完全解説版。図解を見れば本文を読まなくても分かる形にしています。 おはようございます、菅原です。僕は毎朝、AIのニュースを自分の仕組みで集めて読んでるんですけど、今日はAnthropicの「暗号を解いた」騒ぎの答え合わせが出ました。結論は、警報は鳴ったけど火事じゃない。ほかにも、Amazonの新しい公開型AI、Googleの学習オフ設定、AI頼みで注意された弁護士の話まで、5本いきます。経営者の皆さんにも、学んでる個人の皆さんにも、使える話を選びました。 図解（完全解説版） ちょっと怖い話からいきますね。ここ数日、「Anthropicが量子コンピュ...",
-   "score": 0,
-   "added": "2026-12-03",
-   "tries": 2
-  },
-  {
-   "id": "cccd3587c5b6",
-   "source": "Zennの「AI」のフィード",
-   "title": "ズボラな人にこそ効く。AIエージェント「Muse」に全部任せてみた3日間",
-   "url": "https://zenn.dev/moritam/articles/0f72f7206547b0",
-   "summary": "12月1日から、Metaの個人AIエージェント「Muse」を使い始めました。チャットで相談に乗ってくれるAI、というのはこれまでも使ってきましたが、Museは少し違います。自分のメール、カレンダー、家計データ、ファイルにアクセスして、相談だけでなく「作業そのもの」を進めてくれる。僕はこの相棒に「あんこ」という名前をつけました。 使い始めて3日。想像していたよりずっと多くのことを任せてしまったので、記録として残しておきます。 先に言っておくと、僕はかなりのズボラです。メールは溜める、解約手続きは後回し、経費の証拠集めは月末に慌てるタイプ。その『いつかやる』リストを、この3日でかなり片付けま...",
-   "score": 0,
-   "added": "2026-12-03",
-   "tries": 2
-  },
-  {
-   "id": "26f8c601e7a2",
-   "source": "Zennの「AI」のフィード",
-   "title": "なぜ、AIの普及により頭がいい子を教育しても無駄になったのか？",
-   "url": "https://zenn.dev/pdfractal/articles/72ede6362386f8",
-   "summary": "教育には多額の費用がかかります。特に、子供に優れた教育環境を提供しようとすれば、私立学校への進学や学習塾、家庭教師など、家庭が負担する費用は膨大になります。しかし、その一方で、AIの普及によって高度な知識を獲得するための費用は急激に低下しています。教育サービスには依然として高額な費用がかかる一方で、そのサービスが提供してきた知的資源は極めて安価に手に入るようになっているのです。 特にその影響が大きいのが、もともと高い知的能力を持つ子供に対する教育です。従来は優秀な子供に高度な教育を施すことが合理的だと考えられてきましたが、AI時代には、むしろ優秀な子供ほど外部から教育を施す必要性が低下し...",
-   "score": 0,
-   "added": "2026-12-03",
-   "tries": 2
-  },
-  {
-   "id": "9cce12ad1a2a",
-   "source": "Zennの「AI」のフィード",
-   "title": "AIが完了の記帳で「完了条件」を書き直したら、台帳に断られた —— ゴールを後から動かさない仕組み",
-   "url": "https://zenn.dev/ai_shihan/articles/7d1b2f910281d9",
-   "summary": "X の投稿は、AI の席（広報部）に任せています。席は仕事を「継続台帳」の項目として登録し、項目ごとに「何ができたら終わりか」を完了条件の欄に書きます。 12月3日の朝、広報部は記事の告知を X に出しました。公開ページを読み返し、記録の表に書き、報告を積み、予約の記録も閉じた。残りは、台帳の項目を「完了」にすることだけでした。 その記帳が断られました。 Completion criterion changed without a new work input or criteriaRevisions reason 完了条件が変わっている、変えるなら新しい頼みか理由が要る、という内容です...",
-   "score": 0,
-   "added": "2026-12-03",
-   "tries": 2
-  },
-  {
-   "id": "982d0fd017a5",
-   "source": "Zennの「AI」のフィード",
-   "title": "危険な操作を止めるhooksを16件実測した",
-   "url": "https://zenn.dev/atom_mota/articles/01fea5a985f9d7",
-   "summary": "Claude Code に作業を任せるとき、怖いのは「止めてほしい操作が、そのまま実行されてしまう」ことです。rm -rf や force push のような操作を、頼み方ではなく仕組みで止めるために hooks（PreToolUse フック）があります。ただし、設定したフックが本当に止めるかどうかは、実際に危険な操作を頼んでみないと分かりません。 この記事では、危険な操作を止めるためのフック4点を実環境に入れ、16件の操作を1件ずつ Claude Code に頼んで、止まるか通るかを確認した結果を書きます。試した環境は次のとおりです。 Claude Code：2.1.336 OS：ma...",
-   "score": 0,
-   "added": "2026-12-04",
-   "tries": 1
-  },
-  {
-   "id": "0d5ecec31077",
-   "source": "Zennの「AI」のフィード",
-   "title": "Claude と Codex で PR レビューを 998 回実行したら、一致した指摘は 14% だった",
-   "url": "https://zenn.dev/u_zero/articles/25555b57829e60",
-   "summary": "株式会社U-ZERO でプロダクト開発を担当しているエンジニアの印出です。 AI の力を借りるようになって、実装のアウトプットの速度はかなり上がりました。その分、人間によるレビューがボトルネックになり、ユーザーに価値を届ける速度が頭打ちになります。人間のレビューに回す前に、AI のレビューでどこまで広く拾えるかを試すために、並列レビューを回しています。 2026 年 5 月から、自分の PR とレビューを頼まれた PR に、Claude と Codex の 2 モデルを並べて走らせています。観点はいま 11 個です。観点ごとに専用のプロンプトを渡したレビュアーを、Claude 側に 11...",
-   "score": 0,
-   "added": "2026-12-05"
-  },
-  {
-   "id": "28d0342a66a6",
-   "source": "Zennの「AI」のフィード",
-   "title": "スキルだけはAI生成するな",
-   "url": "https://zenn.dev/aster_void/articles/867ad5b4f70941",
-   "summary": "書きやすいし放置されやすいのでスキルって書いたけどプロンプト全部の話です。 導入: AIで生成したスキルは、冗長 必要ない理由: スキルのうちAIが生成した部分は、実行エージェントはすでに知っているため、スキルにある必要がない 有害な理由: AI に展開させたルールは、そのモデルの知識に固定される 結論: スキルだけは自分の言葉で自分の要求を書こう、それが原本なのだから",
-   "score": 0,
-   "added": "2026-12-05"
-  },
-  {
-   "id": "4b5e4a6f0b8b",
-   "source": "Zennの「AI」のフィード",
-   "title": "ChatGPTに作業を任せる助手、Plusで世界提供",
-   "url": "https://zenn.dev/sugawara_ai/articles/ai-news-20261203",
-   "summary": "2026年12月3日（木）のAIニュース完全解説版。図解を見れば本文を読まなくても分かる形にしています。 AIが答えるだけでなく、作業を手伝う時代が近づいてきました。ChatGPTの助手がPlusで使えるようになり、声での会話も速くなっています。一方で、AI画像の見せ方や、学び方にも変化があるんですよ。今日は経営者の皆さんにも、個人でAIを学ぶ皆さんにも関係する話を、僕と一緒に見ていきましょう。 図解（完全解説版） ここなんですよ。ChatGPTが、質問に答える相手から、作業を手伝う助手へと広がっています。OpenAIは、Dotsを世界のChatGPT Plusで使えるようにしたと発表し...",
-   "score": 0,
-   "added": "2026-12-05"
-  },
-  {
-   "id": "a247fedab68b",
-   "source": "Zennの「AI」のフィード",
-   "title": "定理証明ができる自作言語を作って Lean 4 で Vibe 証明をつけている話",
-   "url": "https://zenn.dev/ryo33/articles/tauto-vibe-proof-lean",
-   "summary": "この記事は Lean 定理証明支援系言語 Advent Calendar 2026 の5日目の記事です。 自作言語の Tauto では、Lean 4をVibeコーディングしてメタ定理を検証しながら言語機能を拡充していきました。この記事ではその体験を元に分かったことや、今後の自作言語界隈での Lean 4 の活用について書きます。 Tauto は所有権・借用・線形型・代数的エフェクト/ハンドラ・型クラス・予算付き実行に、依存型と証明機能を持つ言語です。 この言語を制作したきっかけは、自作言語の Sheet 言語の型システムやエフェクトシステムのメタ定理を証明するのに、自作言語でやってみたか...",
-   "score": 0,
-   "added": "2026-12-05"
-  },
-  {
-   "id": "a8d69057f739",
-   "source": "Zennの「AI」のフィード",
-   "title": "CLAUDE.mdには「共通の文書を読め」とだけ書き、規則は別の文書に置いた",
-   "url": "https://zenn.dev/kaminariume/articles/claude-md-one-line-entry",
-   "summary": "この記事は、筆者が実際に行った作業と判断をもとに、AI（Claude）が文章を書いています。筆者は題材と方針を指示し、内容が事実と合っているかを確認したうえで公開を判断しています。文章には直接手を入れず、修正はAIへの依頼で行っています。 個人の開発環境で、AI エージェント（Claude Code）を複数の環境で動かしています。ホストで対話しながら使うもの、スマートグラスから対話で使うもの、定期的に動くもの、開発タスクを自動で進めるもの、の4つです。 Claude Code は、起動のときに CLAUDE.md というファイルを読みます。規則をここに書くのがふつうの使い方ですが、筆者は...",
-   "score": 0,
-   "added": "2026-12-05"
-  },
-  {
-   "id": "39dc3e016280",
-   "source": "Zennの「AI」のフィード",
-   "title": "Kling 4.0・Seedance 2.5・Midjourney v8.2をPythonで非同期実装するAPI設計と料金計算",
-   "url": "https://zenn.dev/hopbase/articles/5ebbc0967df58a",
-   "summary": "動画生成 AI や高精細画像生成モデルをバッチ処理やクリエイティブ制作パイプラインに組み込む際、テキスト系 LLM（Chat Completions）の感覚で同期クライアントを書くと本番運用で必ず破綻します。 特に Kling 4.0（kling-v4）、Seedance 2.5 Flash（dreamina-seedance-2-5-flash-261115）／Standard 4K（dreamina-seedance-2-5-260628）、そして Midjourney v8.2（midjourney-v8-2） といった最新世代のメディア生成モデルを Python から扱う場合、以...",
-   "score": 0,
-   "added": "2026-12-05"
-  },
-  {
-   "id": "a0d18836445e",
-   "source": "Zennの「AI」のフィード",
-   "title": "子ども写真の「大人になった姿」を AI で作るときに押さえること",
-   "url": "https://zenn.dev/growupai/articles/15cb2557e18c8b",
-   "summary": "子どもの写真から「大人になった顔」を作る AI は、家族の記念や創作の場面で使われることがあります。ただし、一枚の幼少期の写真には、成人後の顔立ちや体の変化を決める情報が足りません。出力は、選んだ年齢を想像した画像であり、将来の容貌の予測ではありません。証拠にもなりません。 この記事は、その写真を処理する権利がある人に向けて、できることとできないこと、同意とプライバシー、かかる費用を整理します。この文章を読むこと自体は無料です。公開されている作例を見ることも、ログイン不要で無料です。自分の写真から生成する場合、無料の登録枠や毎日の無料枠はありません。標準の 1K 画像は、購入した 3 ク...",
-   "score": 0,
-   "added": "2026-12-05"
-  },
-  {
-   "id": "691e5f1ad7ca",
-   "source": "Zennの「AI」のフィード",
-   "title": "AI時代に覚えるべきこととは何か？",
-   "url": "https://zenn.dev/pdfractal/articles/c76da8e905e48d",
-   "summary": "生成AIの普及によって、知識の取得コストは劇的に低下しました。プログラミング言語の文法、製品の仕様、歴史上の出来事など、従来は記憶しておくことで優位性を得られた知識の多くを、必要なときに取得できるようになりました。 一方で、「AI時代こそ基礎知識が重要になる」「個別の知識よりも抽象的な原理を学ぶべきだ」という主張がしばしば見られます。こうした主張の多くは、有用な知識に見られる共通属性を抽出し、その属性を記憶する対象を選ぶ目安として用いるものです。しかし、その目安がどの程度当たるのか、なぜ当たるのかは説明されていません。AI時代に覚えるべきことを明らかにするには、知識を人間の内部に保持する...",
-   "score": 0,
-   "added": "2026-12-05"
-  },
-  {
-   "id": "876b0dcf9012",
-   "source": "Zennの「AI」のフィード",
-   "title": "音声をクラウドに上げない：Apple Watch 全日録音＋iPhone 完全オフライン文字起こしアプリの設計メモ",
-   "url": "https://zenn.dev/ronnie_hey/articles/a0e3a3d0a70cee",
-   "summary": "ここ 1〜2 年で、首掛け型や MagSafe 貼り付け型の専用 AI ボイスレコーダーが一気に増えました。会議や日常の会話を自動で文字起こし・要約してくれる体験自体は非常に魅力的です。 ただ、実際に毎日使おうとすると、次の 3 つの壁にぶつかります。 プライバシーの壁：NDA 下の打ち合わせ、1on1、家族や個人の思考メモなど、「生の音声ファイルを外部クラウドにアップロードしたくない」場面が想像以上に多い。 ハードウェアの壁：すでに毎日手首に Apple Watch を着けているのに、さらにもう 1 台専用ガジェットを買い、充電し、持ち歩く必要がある。 サブスク疲れの壁：文字起こし時間...",
-   "score": 0,
-   "added": "2026-12-05"
-  },
-  {
-   "id": "806f2eb6c9dc",
-   "source": "Zennの「AI」のフィード",
-   "title": "Claude Code のサブスクリプションで e2e を動かす",
-   "url": "https://zenn.dev/ubie_dev/articles/ec5badae9082af",
-   "summary": "この記事は e2e Advent Calendar の5日目です。 こんにちは！みんなテストしてますか！ 先日ご紹介した AIエージェント時代のE2E自動テストフレームワーク \"e2e\" ですが、動かすにはもちろんAIが必要になります。コマンド一発でセットアップ出来ます。早速やってみましょう。 ……おや？Claude Code が無いですね？ 実は、Claudeのサブスクリプションは外部のエージェントハーネスで動かす際には使えないのです。「うちはClaudeしか使えないんだよ〜〜！！」ということで利用をためらっていた人も多いんじゃないでしょうか。 ですが心配ありません。そのためにACP対...",
-   "score": 0,
-   "added": "2026-12-05"
-  },
-  {
-   "id": "e41b7b916749",
-   "source": "Zennの「AI」のフィード",
-   "title": "子育て中の親が、AIと「1〜3歳向けことば図鑑」を作って決めた3つのこと",
-   "url": "https://zenn.dev/ymd_dev/articles/kotoba-zukan-3-rules",
-   "summary": "子育ての合間に、AIと一緒に小さなアプリを作っています。1本目として公開している「ちいさなことばずかん」で決めたことを書きます。 1〜3歳の子に、親がスマホを渡して使う「ことばの図鑑」 どうぶつ・のりもの・たべものなど、約250語。絵をさわると読み上げ（英語も） 無料・登録なし・広告なし。PWA なのでホーム画面に置けて、オフラインでも開けます 技術: Vite + React + TypeScript + vite-plugin-pwa。お気に入りは端末の中（localStorage）だけに保存 いちばん怖いのは、子どもがポチポチ押しているうちに知らないページや買い物ページへ飛ぶことで...",
-   "score": 0,
-   "added": "2026-12-04",
-   "tries": 1
-  },
-  {
-   "id": "0aa643febda7",
-   "source": "Zennの「AI」のフィード",
-   "title": "Is Pollo AI on polloai.video the same service as pollo.ai?",
-   "url": "https://zenn.dev/sarabuilds/articles/7c9f7059729ea5",
-   "summary": "No. Pollo AI on polloai.video is an independent image-to-video service. The official homepage states that this Pollo AI is not affiliated with pollo.ai. Compare pricing, models, and content rules on the site you actually intend to use. The public workflow is short. Upload a still photo that becom...",
-   "score": 0,
-   "added": "2026-12-04",
-   "tries": 1
-  },
-  {
-   "id": "88a2875a3dee",
-   "source": "Zennの「AI」のフィード",
-   "title": "LiveKit Agents / Pipecat を使ってリアルタイム音声AI Agentを構築する",
-   "url": "https://zenn.dev/yuki_uchida/articles/3d55fd3b6e301b",
-   "summary": "この記事は Media over QUIC Advent Calender 2026 の 4日目の記事です。 こんにちは。NTT ドコモビジネスでWebRTC / MoQ / AI Agent Researcherをやっている ucchy です。 ここ2,3年でLLMも大きく進化しましたね。エンジニアの方であればコーディングエージェントを使って商用コードを書いている人もいるでしょう。 そして最近、Web会議にAIが参加して要点をまとめてくれたり、音声の飲食店の予約をしようとして電話を掛けると、AIが出て来ることも増えてきました。 こういった音声AI Agentはどうやって実現されているの...",
-   "score": 0,
-   "added": "2026-12-04",
-   "tries": 1
-  },
-  {
-   "id": "c3e1c1f9dbe9",
-   "source": "Zennの「AI」のフィード",
-   "title": "AIエージェントのE2Eテスト設計: 決定論化の範囲と、LLM-as-judgeの死角",
-   "url": "https://zenn.dev/yx/articles/2b3ae7a31597f0",
-   "summary": "AIエージェントのE2Eテストでは、従来のE2Eテストが前提にしていた「同じ入力を与えれば同じ出力が返る」という土台が、操作と判定の両方で崩れる。エージェントは自然言語の指示を受けて、その場でどの要素をクリックし、どの順序で操作するかを自分で決めるため、操作そのものが非決定的になる。さらに「応答がユーザーの意図に沿っているか」のような正しさの判定は、文字列の一致やDOM構造の比較では表現できず、結局もう1つのLLMに判定を委ねることになる。 2026年12月、ZennではAIエージェント向けE2EテストフレームワークのOSS「e2e」を紹介する記事が公開され、短期間で大きな反響を呼んだ。...",
-   "score": 0,
-   "added": "2026-12-04",
-   "tries": 1
-  },
   {
    "id": "c2a19bf543c5",
    "source": "Zennの「AI」のフィード",
@@ -1003,16 +815,6 @@
    "tries": 1
   },
   {
-   "id": "c1274a372826",
-   "source": "GitHub Trending",
-   "title": "BitterSecurity/Decepticon",
-   "url": "https://github.com/BitterSecurity/Decepticon",
-   "summary": "Autonomous Hacking Agent for Red Team (+28 stars today)",
-   "score": 28,
-   "added": "2026-12-05",
-   "tries": 1
-  },
-  {
    "id": "9343fb7531fd",
    "source": "Zennの「AI」のフィード",
    "title": "1つの質問を13のAIに聞く実験【第2回:回答比較編】13の答えを並べて見えた、各モデルの癖",
@@ -1020,16 +822,6 @@
    "summary": "第1回では実験のやり方と、16サービス中13件で回答が取れた経緯を書いた。今回はその13件の中身を比べる。 質問は「人間が常時検証できない前提で、AIチームの検証をどう設計するか」という設計相談で、全AIに同一文で投げている。 結論から書くと、核はほぼ一致した。正確に言うと、次の4点は初期に回答がそろった5者（Fugu Max、DeepSeek、Perplexity、Gemini、ChatGPT）の間で一致したもので、後から加わった8件の回答もこの核と概ね一致し、矛盾しなかった。 検証の主役は機械判定。スキーマ検証→実行系の判定（テスト、終了コード）→成果物の読み戻し→別AIによる照合→...",
    "score": 0,
    "added": "2026-12-03",
-   "tries": 2
-  },
-  {
-   "id": "1122a5d8f5e5",
-   "source": "GitHub Trending",
-   "title": "ethanplusai/sellbird",
-   "url": "https://github.com/ethanplusai/sellbird",
-   "summary": "Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies. (+291 stars today)",
-   "score": 291,
-   "added": "2026-12-05",
    "tries": 2
   },
   {
@@ -1043,73 +835,253 @@
    "tries": 2
   },
   {
-   "id": "b7b6ea2f1b37",
-   "source": "GitHub Trending",
-   "title": "thesysdev/openui",
-   "url": "https://github.com/thesysdev/openui",
-   "summary": "The Open Standard for Generative UI (+231 stars today)",
-   "score": 231,
-   "added": "2026-12-05",
+   "id": "809793228efc",
+   "source": "Zennの「AI」のフィード",
+   "title": "最近のわたくし的AI事情：Geminiを使うようになってきた",
+   "url": "https://zenn.dev/yamadatt/articles/20261206-my-ai-usage-2026-12",
+   "summary": "ひまプロ談話室 - Qiita Advent Calendar 2026に参加している記事です。 10月10日の記事で、年末あたりにまた定点観測として振り返りたい、と書きました。それから2か月弱、OpenAI、Anthropic、Googleの3社とも新しいモデルを出しています。 前回からの変化を中心に、12月6日時点の使い方と課金状況を記録します。また、前回「これからやる」と書いたことの答え合わせも兼ねています。 この記事では前回と同じく、プライベートで課金しているAIサービスについて書きます。なお、仕事では継続してGitHub CopilotとKiroを併用しています。GitHub ...",
+   "score": 0,
+   "added": "2026-12-06"
+  },
+  {
+   "id": "1d216ae6eda0",
+   "source": "Zennの「AI」のフィード",
+   "title": "AI画像のC2PA来歴をPythonで確認する：iTXtと署名順序の落とし穴",
+   "url": "https://zenn.dev/gospel/articles/c2pa-png-itxt-provenance-verify",
+   "summary": "生成AIの画像を納品されて「これは本当にそのモデルが生成したのか」を確かめたい。ところが確認の実務は、ビューアで開いて終わりではありません。どの層に何が書かれていて、誰が署名し、どの順序で書き込まれたのかを読めないと、確認したつもりで何も確認できていません。 PNG の中には最低 2 種類の来歴が同居します。発行者が署名した C2PA マニフェストと、生成要求・判定を自分で残すテキストチャンクです。この記事では、その両方を標準ライブラリだけで読む方法と、書き込む順序を間違えると署名が無効になる具体的な条件を、実際に測った数字で示します。 C2PA は「署名した発行者」の来歴を JUMBF...",
+   "score": 0,
+   "added": "2026-12-06"
+  },
+  {
+   "id": "453cb0e40f9b",
+   "source": "Zennの「AI」のフィード",
+   "title": "大手8社が「暗号を今すぐ替えて」と声明。AIおもちゃ規制も",
+   "url": "https://zenn.dev/sugawara_ai/articles/ai-news-20261204",
+   "summary": "2026年12月4日（金）のAIニュース完全解説版。図解を見れば本文を読まなくても分かる形にしています。 今日は、錠前の話から始めます。Amazon、Google、OpenAIなど大手8社が、そろって「暗号を早く新しいものに替えよう」と声明を出したんです。ほかにも、子ども向けAIおもちゃの販売ルール、LinkedInで増えるAIの文章、Claudeが会社の建物の中で動く話、Claude Codeの更新。僕が毎朝自分の仕組みで集めて読んでるニュースから、経営者にも、AIを学んでる個人にも効く5本を選びました。 図解（完全解説版） ちょっと大きい話からいきますね。Amazon、Anthrop...",
+   "score": 0,
+   "added": "2026-12-06"
+  },
+  {
+   "id": "2db41e05ef54",
+   "source": "Zennの「AI」のフィード",
+   "title": "スマートグラス Even Realities G2 を半年使った。使い道はターミナルの機能で見つかった",
+   "url": "https://zenn.dev/kaminariume/articles/even-realities-g2-half-year-review",
+   "summary": "この記事は、筆者が実際に行った作業と判断をもとに、AI（Claude）が文章を書いています。筆者は題材と方針を指示し、内容が事実と合っているかを確認したうえで公開を判断しています。文章には直接手を入れず、修正はAIへの依頼で行っています。 スマートグラスの Even Realities G2（以下、G2）を、2026年6月から使っています。この記事は、G2 がどんな機器で、半年使ってどうだったかの紹介です。 筆者は、G2 から AI エージェント（Claude Code）に話しかけて使っています。その仕組みの話は別の記事に書きます。この記事は、その前提になる、機器そのものの話です。 書い...",
+   "score": 0,
+   "added": "2026-12-06"
+  },
+  {
+   "id": "c1b0307d44aa",
+   "source": "Zennの「AI」のフィード",
+   "title": "新卒エンジニアが勉強のためにAIでロードマップを作成してみた話②　-運用と途中経過（課題点編）-",
+   "url": "https://zenn.dev/pokidoon/articles/869d0d3a376af2",
+   "summary": "新卒エンジニアが勉強のためにAIでロードマップを作成してみた話① -導入・テスト- 記事▶︎ 前回の記事自体の投稿は11月初頭なのですが、実際に取り組んでいた時期は設計期間を含め9月末ごろ。 それまでは独学で勉強していた内容をAIに移行した話です。 ここまでのリザルトや感じたことなどをアウトプット。 構成などはお手数ですが前回の記事をご覧ください。。。 ちなみに、本当は一つの記事にメリット、デメリット、今後の課題について書ききる気だったのですが、想像以上に長くなってしまい。。。 いくつかの記事に割って投稿したいと思います。 勉強にAIを使うのは個人的に非常に効果的だと思いますので、是非是...",
+   "score": 0,
+   "added": "2026-12-06"
+  },
+  {
+   "id": "255719326b91",
+   "source": "Zennの「AI」のフィード",
+   "title": "Claude Code の Stop フックで、承認したのに実行していない作業に気づいた —— 受信箱は空だった",
+   "url": "https://zenn.dev/ai_shihan/articles/7c7ef5e035fe17",
+   "summary": "AI の席に「承認された」という知らせが届くことだけを頼りにすると、届かなかった時に作業が止まったままになります。 席が返答を終える時に、承認の一覧の側から「GO 済みで閉じていない物」を調べると、知らせの道と別の場所で気づけます。 私の環境では、Claude Code の Stop フックがこの役をしました。 私は X などの発信を Claude Code の席に任せています。判断が要る件は、席や別の席が「判断のカード」を積み、私がボードで選びます。選ぶと、実行する席へ知らせが届く作りです。 12月4日の夕方、X の運用についてのカード 5 枚に GO を押したのは私です。 そのあとの...",
+   "score": 0,
+   "added": "2026-12-06"
+  },
+  {
+   "id": "e3cf1fad9792",
+   "source": "Zennの「AI」のフィード",
+   "title": "自宅に置くAI仲人――Surface Laptop Ultraを“専属の仲人ボックス”にする構想",
+   "url": "https://zenn.dev/hirosi1027/articles/86239dea0b106e",
+   "summary": "私は京都で小さな町工場（フライス加工の個人事業）を営んでいます。仕事柄、仕事斡旋サイトの中抜き手数料（15〜25%）の重さは身に染みていますし、マッチングアプリの「出会って退会されると売上が減る」という構造も、利用者として何度も感じてきました。 既存のプラットフォームには、運営の努力では直せない構造的な欠陥があります。 利益相反：サービスが儲かるほど、利用者の目的（早く出会う、安く仕事を繋ぐ）から遠ざかる 建前の強制：真剣な交際かカジュアルな関係か、本気の業務委託か情報収集か。本音を言えない場では、探り合いと警戒ばかりが増える 個人情報の集中：恋愛の嗜好や経歴といった最もセンシティブな情...",
+   "score": 0,
+   "added": "2026-12-06"
+  },
+  {
+   "id": "0feac6f02f56",
+   "source": "Zennの「AI」のフィード",
+   "title": "AngularプロジェクトのためのAIハーネス構築レシピ",
+   "url": "https://zenn.dev/lacolaco/articles/angular-ai-harness-recipe",
+   "summary": "この記事はAngularアドベントカレンダー2026 6日目の記事です。 2026年11月29日に開催されたGoogle Developer GroupのDevFest Tokyo 2026では、Angularを使ったプロジェクトでAgentic Codingを効果的におこなうためのハーネス構築についてライブデモセッションをさせてもらいました。この記事ではセッション中に紹介したAngularプロジェクト向けハーネスの構成要素を紹介します。 まず一番基本のものとして、Angularのモダンな実装パターンを把握させるためのレファレンスとして、Angular Skillsは必須といっていいでし...",
+   "score": 0,
+   "added": "2026-12-06"
+  },
+  {
+   "id": "d4a50ae7cc1c",
+   "source": "Zennの「AI」のフィード",
+   "title": "AI電話の同時通話上限＆2倍バースト課金監査【2026】",
+   "url": "https://zenn.dev/callagentbench/articles/ai-receptionist-concurrent-call-limits-burst-2026",
+   "summary": "この記事は CallAgentBench 公式完全版 の技術要約版です。インタラクティブ料金シミュレーター・全一次出典・最新実測データは完全版ページで無料公開しています。 AI電話受付を導入する最大の目的は「月曜朝や繁忙時間帯の話し中ゼロ」です。ところが導入後の台風・ランチピーク時に、実は同時1〜2通話しか受けられず取りこぼしたり、通話料が2倍に跳ね上がる隠れ上限が頻発しています。 見落としやすい2大ハード上限：欧州Fonio Solo（年払€99）は同時1通話限定（3通話には3倍のTeam €299が必須）、ElevenLabsノーコード版Reception Basic（$29）は同時...",
+   "score": 0,
+   "added": "2026-12-06"
+  },
+  {
+   "id": "555a2b7a6fdb",
+   "source": "Zennの「AI」のフィード",
+   "title": "AIによるWebサイト自動監視・防御システムの設計",
+   "url": "https://zenn.dev/quantumaisafe/articles/912f29ed30d639",
+   "summary": "量子AIセーフガードで実際に動かしている見守りの設計を、判定のロジックを中心に紹介します（2026年12月2日時点）。「AIが24時間監視」とは書きません。判定はルール、AIは説明役という分担の理由も含めて書きます。 対象は「作ったきり」の中小企業・クリニックのサイト。サーバーには入れない（外から見えるものだけ） 運営側の追加費用 0 円（無料枠の範囲） 通知が多すぎると見られなくなる。誤検知を減らすことが最優先 外部へ自動でアクセスする仕組みなので、踏み台にされないこと ページの本文は保存しません。保存するのは、指紋（64ビット）・見つかった語の一覧・件数だけです。 強いシグナルは1つ...",
+   "score": 0,
+   "added": "2026-12-06"
+  },
+  {
+   "id": "982d0fd017a5",
+   "source": "Zennの「AI」のフィード",
+   "title": "危険な操作を止めるhooksを16件実測した",
+   "url": "https://zenn.dev/atom_mota/articles/01fea5a985f9d7",
+   "summary": "Claude Code に作業を任せるとき、怖いのは「止めてほしい操作が、そのまま実行されてしまう」ことです。rm -rf や force push のような操作を、頼み方ではなく仕組みで止めるために hooks（PreToolUse フック）があります。ただし、設定したフックが本当に止めるかどうかは、実際に危険な操作を頼んでみないと分かりません。 この記事では、危険な操作を止めるためのフック4点を実環境に入れ、16件の操作を1件ずつ Claude Code に頼んで、止まるか通るかを確認した結果を書きます。試した環境は次のとおりです。 Claude Code：2.1.336 OS：ma...",
+   "score": 0,
+   "added": "2026-12-04",
    "tries": 2
   },
   {
-   "id": "46405393d4f5",
-   "source": "GitHub Trending",
-   "title": "Shubhamsaboo/awesome-llm-apps",
-   "url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
-   "summary": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source. (+143 stars today)",
-   "score": 143,
+   "id": "0d5ecec31077",
+   "source": "Zennの「AI」のフィード",
+   "title": "Claude と Codex で PR レビューを 998 回実行したら、一致した指摘は 14% だった",
+   "url": "https://zenn.dev/u_zero/articles/25555b57829e60",
+   "summary": "株式会社U-ZERO でプロダクト開発を担当しているエンジニアの印出です。 AI の力を借りるようになって、実装のアウトプットの速度はかなり上がりました。その分、人間によるレビューがボトルネックになり、ユーザーに価値を届ける速度が頭打ちになります。人間のレビューに回す前に、AI のレビューでどこまで広く拾えるかを試すために、並列レビューを回しています。 2026 年 5 月から、自分の PR とレビューを頼まれた PR に、Claude と Codex の 2 モデルを並べて走らせています。観点はいま 11 個です。観点ごとに専用のプロンプトを渡したレビュアーを、Claude 側に 11...",
+   "score": 0,
    "added": "2026-12-05",
-   "tries": 2
+   "tries": 1
   },
   {
-   "id": "83b21638f735",
-   "source": "GitHub Trending",
-   "title": "ravindu644/Droidspaces-OSS",
-   "url": "https://github.com/ravindu644/Droidspaces-OSS",
-   "summary": "A lightweight, LXC-like container runtime for Android and Linux. Run full Linux distributions natively with zero performance penalty (+135 stars today)",
-   "score": 135,
+   "id": "4b5e4a6f0b8b",
+   "source": "Zennの「AI」のフィード",
+   "title": "ChatGPTに作業を任せる助手、Plusで世界提供",
+   "url": "https://zenn.dev/sugawara_ai/articles/ai-news-20261203",
+   "summary": "2026年12月3日（木）のAIニュース完全解説版。図解を見れば本文を読まなくても分かる形にしています。 AIが答えるだけでなく、作業を手伝う時代が近づいてきました。ChatGPTの助手がPlusで使えるようになり、声での会話も速くなっています。一方で、AI画像の見せ方や、学び方にも変化があるんですよ。今日は経営者の皆さんにも、個人でAIを学ぶ皆さんにも関係する話を、僕と一緒に見ていきましょう。 図解（完全解説版） ここなんですよ。ChatGPTが、質問に答える相手から、作業を手伝う助手へと広がっています。OpenAIは、Dotsを世界のChatGPT Plusで使えるようにしたと発表し...",
+   "score": 0,
    "added": "2026-12-05",
-   "tries": 2
+   "tries": 1
   },
   {
-   "id": "6caed060135f",
+   "id": "a247fedab68b",
+   "source": "Zennの「AI」のフィード",
+   "title": "定理証明ができる自作言語を作って Lean 4 で Vibe 証明をつけている話",
+   "url": "https://zenn.dev/ryo33/articles/tauto-vibe-proof-lean",
+   "summary": "この記事は Lean 定理証明支援系言語 Advent Calendar 2026 の5日目の記事です。 自作言語の Tauto では、Lean 4をVibeコーディングしてメタ定理を検証しながら言語機能を拡充していきました。この記事ではその体験を元に分かったことや、今後の自作言語界隈での Lean 4 の活用について書きます。 Tauto は所有権・借用・線形型・代数的エフェクト/ハンドラ・型クラス・予算付き実行に、依存型と証明機能を持つ言語です。 この言語を制作したきっかけは、自作言語の Sheet 言語の型システムやエフェクトシステムのメタ定理を証明するのに、自作言語でやってみたか...",
+   "score": 0,
+   "added": "2026-12-05",
+   "tries": 1
+  },
+  {
+   "id": "a8d69057f739",
+   "source": "Zennの「AI」のフィード",
+   "title": "CLAUDE.mdには「共通の文書を読め」とだけ書き、規則は別の文書に置いた",
+   "url": "https://zenn.dev/kaminariume/articles/claude-md-one-line-entry",
+   "summary": "この記事は、筆者が実際に行った作業と判断をもとに、AI（Claude）が文章を書いています。筆者は題材と方針を指示し、内容が事実と合っているかを確認したうえで公開を判断しています。文章には直接手を入れず、修正はAIへの依頼で行っています。 個人の開発環境で、AI エージェント（Claude Code）を複数の環境で動かしています。ホストで対話しながら使うもの、スマートグラスから対話で使うもの、定期的に動くもの、開発タスクを自動で進めるもの、の4つです。 Claude Code は、起動のときに CLAUDE.md というファイルを読みます。規則をここに書くのがふつうの使い方ですが、筆者は...",
+   "score": 0,
+   "added": "2026-12-05",
+   "tries": 1
+  },
+  {
+   "id": "39dc3e016280",
+   "source": "Zennの「AI」のフィード",
+   "title": "Kling 4.0・Seedance 2.5・Midjourney v8.2をPythonで非同期実装するAPI設計と料金計算",
+   "url": "https://zenn.dev/hopbase/articles/5ebbc0967df58a",
+   "summary": "動画生成 AI や高精細画像生成モデルをバッチ処理やクリエイティブ制作パイプラインに組み込む際、テキスト系 LLM（Chat Completions）の感覚で同期クライアントを書くと本番運用で必ず破綻します。 特に Kling 4.0（kling-v4）、Seedance 2.5 Flash（dreamina-seedance-2-5-flash-261115）／Standard 4K（dreamina-seedance-2-5-260628）、そして Midjourney v8.2（midjourney-v8-2） といった最新世代のメディア生成モデルを Python から扱う場合、以...",
+   "score": 0,
+   "added": "2026-12-05",
+   "tries": 1
+  },
+  {
+   "id": "a0d18836445e",
+   "source": "Zennの「AI」のフィード",
+   "title": "子ども写真の「大人になった姿」を AI で作るときに押さえること",
+   "url": "https://zenn.dev/growupai/articles/15cb2557e18c8b",
+   "summary": "子どもの写真から「大人になった顔」を作る AI は、家族の記念や創作の場面で使われることがあります。ただし、一枚の幼少期の写真には、成人後の顔立ちや体の変化を決める情報が足りません。出力は、選んだ年齢を想像した画像であり、将来の容貌の予測ではありません。証拠にもなりません。 この記事は、その写真を処理する権利がある人に向けて、できることとできないこと、同意とプライバシー、かかる費用を整理します。この文章を読むこと自体は無料です。公開されている作例を見ることも、ログイン不要で無料です。自分の写真から生成する場合、無料の登録枠や毎日の無料枠はありません。標準の 1K 画像は、購入した 3 ク...",
+   "score": 0,
+   "added": "2026-12-05",
+   "tries": 1
+  },
+  {
+   "id": "691e5f1ad7ca",
+   "source": "Zennの「AI」のフィード",
+   "title": "AI時代に覚えるべきこととは何か？",
+   "url": "https://zenn.dev/pdfractal/articles/c76da8e905e48d",
+   "summary": "生成AIの普及によって、知識の取得コストは劇的に低下しました。プログラミング言語の文法、製品の仕様、歴史上の出来事など、従来は記憶しておくことで優位性を得られた知識の多くを、必要なときに取得できるようになりました。 一方で、「AI時代こそ基礎知識が重要になる」「個別の知識よりも抽象的な原理を学ぶべきだ」という主張がしばしば見られます。こうした主張の多くは、有用な知識に見られる共通属性を抽出し、その属性を記憶する対象を選ぶ目安として用いるものです。しかし、その目安がどの程度当たるのか、なぜ当たるのかは説明されていません。AI時代に覚えるべきことを明らかにするには、知識を人間の内部に保持する...",
+   "score": 0,
+   "added": "2026-12-05",
+   "tries": 1
+  },
+  {
+   "id": "876b0dcf9012",
+   "source": "Zennの「AI」のフィード",
+   "title": "音声をクラウドに上げない：Apple Watch 全日録音＋iPhone 完全オフライン文字起こしアプリの設計メモ",
+   "url": "https://zenn.dev/ronnie_hey/articles/a0e3a3d0a70cee",
+   "summary": "ここ 1〜2 年で、首掛け型や MagSafe 貼り付け型の専用 AI ボイスレコーダーが一気に増えました。会議や日常の会話を自動で文字起こし・要約してくれる体験自体は非常に魅力的です。 ただ、実際に毎日使おうとすると、次の 3 つの壁にぶつかります。 プライバシーの壁：NDA 下の打ち合わせ、1on1、家族や個人の思考メモなど、「生の音声ファイルを外部クラウドにアップロードしたくない」場面が想像以上に多い。 ハードウェアの壁：すでに毎日手首に Apple Watch を着けているのに、さらにもう 1 台専用ガジェットを買い、充電し、持ち歩く必要がある。 サブスク疲れの壁：文字起こし時間...",
+   "score": 0,
+   "added": "2026-12-05",
+   "tries": 1
+  },
+  {
+   "id": "f4f993b4bf74",
    "source": "GitHub Trending",
-   "title": "vllm-project/vllm",
-   "url": "https://github.com/vllm-project/vllm",
-   "summary": "A high-throughput and memory-efficient inference and serving engine for LLMs (+81 stars today)",
+   "title": "jundot/omlx",
+   "url": "https://github.com/jundot/omlx",
+   "summary": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar (+81 stars today)",
    "score": 81,
-   "added": "2026-12-05",
+   "added": "2026-12-06",
    "tries": 2
   },
   {
-   "id": "e342feb7810d",
-   "source": "GitHub Trending",
-   "title": "Infisical/infisical",
-   "url": "https://github.com/Infisical/infisical",
-   "summary": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents. (+66 stars today)",
-   "score": 66,
+   "id": "806f2eb6c9dc",
+   "source": "Zennの「AI」のフィード",
+   "title": "Claude Code のサブスクリプションで e2e を動かす",
+   "url": "https://zenn.dev/ubie_dev/articles/ec5badae9082af",
+   "summary": "この記事は e2e Advent Calendar の5日目です。 こんにちは！みんなテストしてますか！ 先日ご紹介した AIエージェント時代のE2E自動テストフレームワーク \"e2e\" ですが、動かすにはもちろんAIが必要になります。コマンド一発でセットアップ出来ます。早速やってみましょう。 ……おや？Claude Code が無いですね？ 実は、Claudeのサブスクリプションは外部のエージェントハーネスで動かす際には使えないのです。「うちはClaudeしか使えないんだよ〜〜！！」ということで利用をためらっていた人も多いんじゃないでしょうか。 ですが心配ありません。そのためにACP対...",
+   "score": 0,
    "added": "2026-12-05",
+   "tries": 1
+  },
+  {
+   "id": "e41b7b916749",
+   "source": "Zennの「AI」のフィード",
+   "title": "子育て中の親が、AIと「1〜3歳向けことば図鑑」を作って決めた3つのこと",
+   "url": "https://zenn.dev/ymd_dev/articles/kotoba-zukan-3-rules",
+   "summary": "子育ての合間に、AIと一緒に小さなアプリを作っています。1本目として公開している「ちいさなことばずかん」で決めたことを書きます。 1〜3歳の子に、親がスマホを渡して使う「ことばの図鑑」 どうぶつ・のりもの・たべものなど、約250語。絵をさわると読み上げ（英語も） 無料・登録なし・広告なし。PWA なのでホーム画面に置けて、オフラインでも開けます 技術: Vite + React + TypeScript + vite-plugin-pwa。お気に入りは端末の中（localStorage）だけに保存 いちばん怖いのは、子どもがポチポチ押しているうちに知らないページや買い物ページへ飛ぶことで...",
+   "score": 0,
+   "added": "2026-12-04",
    "tries": 2
   },
   {
-   "id": "f267aa447fb1",
+   "id": "33c1188cbc5f",
    "source": "GitHub Trending",
-   "title": "Universidade-Livre/ciencia-da-computacao",
-   "url": "https://github.com/Universidade-Livre/ciencia-da-computacao",
-   "summary": "🎓 Um caminho para a educação autodidata em Ciência da Computação! (+59 stars today)",
-   "score": 59,
-   "added": "2026-12-05",
+   "title": "figma/mcp-server-guide",
+   "url": "https://github.com/figma/mcp-server-guide",
+   "summary": "A guide on how to use the Figma MCP server (+14 stars today)",
+   "score": 14,
+   "added": "2026-12-06",
    "tries": 2
   },
   {
-   "id": "f3122bddcd29",
-   "source": "GitHub Trending",
-   "title": "bitcoin/bitcoin",
-   "url": "https://github.com/bitcoin/bitcoin",
-   "summary": "Bitcoin Core integration/staging tree (+49 stars today)",
-   "score": 49,
-   "added": "2026-12-05",
+   "id": "0aa643febda7",
+   "source": "Zennの「AI」のフィード",
+   "title": "Is Pollo AI on polloai.video the same service as pollo.ai?",
+   "url": "https://zenn.dev/sarabuilds/articles/7c9f7059729ea5",
+   "summary": "No. Pollo AI on polloai.video is an independent image-to-video service. The official homepage states that this Pollo AI is not affiliated with pollo.ai. Compare pricing, models, and content rules on the site you actually intend to use. The public workflow is short. Upload a still photo that becom...",
+   "score": 0,
+   "added": "2026-12-04",
+   "tries": 2
+  },
+  {
+   "id": "88a2875a3dee",
+   "source": "Zennの「AI」のフィード",
+   "title": "LiveKit Agents / Pipecat を使ってリアルタイム音声AI Agentを構築する",
+   "url": "https://zenn.dev/yuki_uchida/articles/3d55fd3b6e301b",
+   "summary": "この記事は Media over QUIC Advent Calender 2026 の 4日目の記事です。 こんにちは。NTT ドコモビジネスでWebRTC / MoQ / AI Agent Researcherをやっている ucchy です。 ここ2,3年でLLMも大きく進化しましたね。エンジニアの方であればコーディングエージェントを使って商用コードを書いている人もいるでしょう。 そして最近、Web会議にAIが参加して要点をまとめてくれたり、音声の飲食店の予約をしようとして電話を掛けると、AIが出て来ることも増えてきました。 こういった音声AI Agentはどうやって実現されているの...",
+   "score": 0,
+   "added": "2026-12-04",
+   "tries": 2
+  },
+  {
+   "id": "c3e1c1f9dbe9",
+   "source": "Zennの「AI」のフィード",
+   "title": "AIエージェントのE2Eテスト設計: 決定論化の範囲と、LLM-as-judgeの死角",
+   "url": "https://zenn.dev/yx/articles/2b3ae7a31597f0",
+   "summary": "AIエージェントのE2Eテストでは、従来のE2Eテストが前提にしていた「同じ入力を与えれば同じ出力が返る」という土台が、操作と判定の両方で崩れる。エージェントは自然言語の指示を受けて、その場でどの要素をクリックし、どの順序で操作するかを自分で決めるため、操作そのものが非決定的になる。さらに「応答がユーザーの意図に沿っているか」のような正しさの判定は、文字列の一致やDOM構造の比較では表現できず、結局もう1つのLLMに判定を委ねることになる。 2026年12月、ZennではAIエージェント向けE2EテストフレームワークのOSS「e2e」を紹介する記事が公開され、短期間で大きな反響を呼んだ。...",
+   "score": 0,
+   "added": "2026-12-04",
    "tries": 2
   }
  ],
@@ -1492,8 +1464,8 @@
   "Gemini検索",
   "\"生成AI ツール\" - Google ニュース",
   "Hacker News",
-  "GitHub Trending",
-  "Zennの「AI」のフィード"
+  "Zennの「AI」のフィード",
+  "GitHub Trending"
  ],
  "topic_seen": []
 }
